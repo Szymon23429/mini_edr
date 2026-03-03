@@ -1,0 +1,16 @@
+{
+  "process_monitor": {
+    "enabled": true,
+    "high_risk_processes": ["powershell.exe", "cmd.exe", "wmic.exe"]
+  },
+  "file_monitor": {
+    "enabled": true,
+    "paths": ["C:\\Users\\Komputer\\Documents", "C:\\Users\\Komputer\\Downloads"]
+  },
+  "persistence_monitor": {
+    "enabled": true
+  },
+  "network_monitor": {
+    "enabled": true
+  }
+}

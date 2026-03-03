@@ -1,0 +1,80 @@
+{"timestamp": "2026-03-03T07:50:50.967345", "type": "process_creation", "details": {"process_name": "powershell.exe", "path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "pid": 12164, "reasons": ["high-risk process"]}, "risk_score": 20}
+{"timestamp": "2026-03-03T07:50:50.967852", "type": "process_creation", "details": {"process_name": "powershell.exe", "path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "pid": 13276, "reasons": ["high-risk process"]}, "risk_score": 20}
+{"timestamp": "2026-03-03T07:50:55.971565", "type": "process_creation", "details": {"process_name": "powershell.exe", "path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "pid": 12164, "reasons": ["high-risk process"]}, "risk_score": 20}
+{"timestamp": "2026-03-03T07:50:55.977919", "type": "process_creation", "details": {"process_name": "powershell.exe", "path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "pid": 13276, "reasons": ["high-risk process"]}, "risk_score": 20}
+{"timestamp": "2026-03-03T07:53:56.373776", "type": "process_creation", "details": {"process_name": "powershell.exe", "path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "pid": 12164, "reasons": ["high-risk process"]}, "risk_score": 20}
+{"timestamp": "2026-03-03T07:53:56.374500", "type": "process_creation", "details": {"process_name": "powershell.exe", "path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "pid": 13276, "reasons": ["high-risk process"]}, "risk_score": 20}
+{"timestamp": "2026-03-03T07:53:56.377878", "type": "persistence_change", "details": {"file_path": "C:\\Users\\Komputer\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\desktop.ini", "event": "startup_entry"}, "risk_score": 40}
+{"timestamp": "2026-03-03T07:53:56.378899", "type": "network_connection", "details": {"pid": 0, "remote_ip": "52.33.154.25", "remote_port": 443, "status": "TIME_WAIT"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.379095", "type": "persistence_change", "details": {"file_path": "C:\\Users\\Komputer\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\Rainmeter.lnk", "event": "startup_entry"}, "risk_score": 40}
+{"timestamp": "2026-03-03T07:53:56.379286", "type": "network_connection", "details": {"pid": 20700, "remote_ip": "127.0.0.1", "remote_port": 60718, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.379456", "type": "network_connection", "details": {"pid": 2988, "remote_ip": "34.120.68.241", "remote_port": 443, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.379573", "type": "network_connection", "details": {"pid": 10200, "remote_ip": "127.0.0.1", "remote_port": 60919, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.379662", "type": "network_connection", "details": {"pid": 4920, "remote_ip": "127.0.0.1", "remote_port": 49687, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.379749", "type": "network_connection", "details": {"pid": 20700, "remote_ip": "127.0.0.1", "remote_port": 50998, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.379921", "type": "network_connection", "details": {"pid": 20700, "remote_ip": "127.0.0.1", "remote_port": 54524, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.380027", "type": "network_connection", "details": {"pid": 6748, "remote_ip": "23.201.43.240", "remote_port": 443, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.380175", "type": "network_connection", "details": {"pid": 20700, "remote_ip": "127.0.0.1", "remote_port": 60717, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.380285", "type": "network_connection", "details": {"pid": 7260, "remote_ip": "127.0.0.1", "remote_port": 49731, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.380383", "type": "network_connection", "details": {"pid": 2988, "remote_ip": "127.0.0.1", "remote_port": 54952, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.380511", "type": "network_connection", "details": {"pid": 24396, "remote_ip": "172.64.155.209", "remote_port": 443, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.380642", "type": "network_connection", "details": {"pid": 10776, "remote_ip": "127.0.0.1", "remote_port": 49738, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.380780", "type": "network_connection", "details": {"pid": 7624, "remote_ip": "192.168.1.8", "remote_port": 8009, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.380954", "type": "network_connection", "details": {"pid": 20424, "remote_ip": "127.0.0.1", "remote_port": 54859, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.381104", "type": "network_connection", "details": {"pid": 24396, "remote_ip": "44.237.104.185", "remote_port": 443, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.381223", "type": "network_connection", "details": {"pid": 2988, "remote_ip": "34.120.243.77", "remote_port": 443, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.381322", "type": "network_connection", "details": {"pid": 11540, "remote_ip": "34.96.98.129", "remote_port": 443, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.381394", "type": "network_connection", "details": {"pid": 9740, "remote_ip": "127.0.0.1", "remote_port": 6327, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.381501", "type": "network_connection", "details": {"pid": 20700, "remote_ip": "127.0.0.1", "remote_port": 60716, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.381574", "type": "network_connection", "details": {"pid": 10200, "remote_ip": "127.0.0.1", "remote_port": 60906, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.381682", "type": "network_connection", "details": {"pid": 10200, "remote_ip": "127.0.0.1", "remote_port": 6327, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.381790", "type": "network_connection", "details": {"pid": 7624, "remote_ip": "192.168.1.2", "remote_port": 8009, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.381884", "type": "network_connection", "details": {"pid": 7300, "remote_ip": "34.120.68.241", "remote_port": 443, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.381994", "type": "network_connection", "details": {"pid": 20700, "remote_ip": "127.0.0.1", "remote_port": 60714, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.382065", "type": "network_connection", "details": {"pid": 0, "remote_ip": "127.0.0.1", "remote_port": 54521, "status": "TIME_WAIT"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.382117", "type": "network_connection", "details": {"pid": 2988, "remote_ip": "127.0.0.1", "remote_port": 49668, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.382164", "type": "network_connection", "details": {"pid": 7528, "remote_ip": "172.211.123.250", "remote_port": 443, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.382211", "type": "network_connection", "details": {"pid": 23692, "remote_ip": "127.0.0.1", "remote_port": 60714, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.382256", "type": "network_connection", "details": {"pid": 24396, "remote_ip": "192.168.1.8", "remote_port": 8009, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.382317", "type": "network_connection", "details": {"pid": 7624, "remote_ip": "192.168.1.8", "remote_port": 8008, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.382382", "type": "network_connection", "details": {"pid": 7300, "remote_ip": "104.17.107.108", "remote_port": 443, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.382557", "type": "network_connection", "details": {"pid": 10200, "remote_ip": "127.0.0.1", "remote_port": 60715, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.382653", "type": "network_connection", "details": {"pid": 7624, "remote_ip": "192.168.1.2", "remote_port": 8008, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.382759", "type": "network_connection", "details": {"pid": 7260, "remote_ip": "127.0.0.1", "remote_port": 49732, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.382850", "type": "network_connection", "details": {"pid": 2988, "remote_ip": "127.0.0.1", "remote_port": 49667, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.383009", "type": "network_connection", "details": {"pid": 20424, "remote_ip": "34.120.68.241", "remote_port": 443, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.383188", "type": "network_connection", "details": {"pid": 20700, "remote_ip": "127.0.0.1", "remote_port": 54433, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.383377", "type": "network_connection", "details": {"pid": 9368, "remote_ip": "23.201.43.245", "remote_port": 443, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.383536", "type": "network_connection", "details": {"pid": 15000, "remote_ip": "20.189.173.11", "remote_port": 443, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.383692", "type": "network_connection", "details": {"pid": 21788, "remote_ip": "51.11.192.50", "remote_port": 443, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.383811", "type": "network_connection", "details": {"pid": 20700, "remote_ip": "127.0.0.1", "remote_port": 60913, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.383958", "type": "network_connection", "details": {"pid": 20700, "remote_ip": "127.0.0.1", "remote_port": 60893, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.384075", "type": "network_connection", "details": {"pid": 10200, "remote_ip": "127.0.0.1", "remote_port": 60714, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.384195", "type": "network_connection", "details": {"pid": 10776, "remote_ip": "127.0.0.1", "remote_port": 49739, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.384361", "type": "network_connection", "details": {"pid": 20700, "remote_ip": "127.0.0.1", "remote_port": 60719, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.384482", "type": "network_connection", "details": {"pid": 7300, "remote_ip": "127.0.0.1", "remote_port": 51679, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.384622", "type": "network_connection", "details": {"pid": 10200, "remote_ip": "127.0.0.1", "remote_port": 60916, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.384796", "type": "network_connection", "details": {"pid": 4920, "remote_ip": "127.0.0.1", "remote_port": 49686, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.384930", "type": "network_connection", "details": {"pid": 23692, "remote_ip": "127.0.0.1", "remote_port": 6327, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.385116", "type": "network_connection", "details": {"pid": 7300, "remote_ip": "34.120.243.77", "remote_port": 443, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.385236", "type": "network_connection", "details": {"pid": 20700, "remote_ip": "127.0.0.1", "remote_port": 52601, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.385363", "type": "network_connection", "details": {"pid": 10200, "remote_ip": "127.0.0.1", "remote_port": 60920, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.385487", "type": "network_connection", "details": {"pid": 10200, "remote_ip": "127.0.0.1", "remote_port": 60912, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.385595", "type": "network_connection", "details": {"pid": 7300, "remote_ip": "127.0.0.1", "remote_port": 51678, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.385716", "type": "network_connection", "details": {"pid": 24396, "remote_ip": "192.168.1.2", "remote_port": 8009, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.386054", "type": "network_connection", "details": {"pid": 20700, "remote_ip": "127.0.0.1", "remote_port": 60892, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.386179", "type": "network_connection", "details": {"pid": 20700, "remote_ip": "127.0.0.1", "remote_port": 60909, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.386278", "type": "network_connection", "details": {"pid": 10200, "remote_ip": "127.0.0.1", "remote_port": 60905, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.386362", "type": "network_connection", "details": {"pid": 2988, "remote_ip": "127.0.0.1", "remote_port": 54951, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.386546", "type": "network_connection", "details": {"pid": 2988, "remote_ip": "104.17.108.108", "remote_port": 443, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.386664", "type": "network_connection", "details": {"pid": 16524, "remote_ip": "20.190.159.71", "remote_port": 443, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.386830", "type": "network_connection", "details": {"pid": 20424, "remote_ip": "127.0.0.1", "remote_port": 54860, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.386969", "type": "network_connection", "details": {"pid": 9368, "remote_ip": "13.107.253.44", "remote_port": 443, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.387126", "type": "network_connection", "details": {"pid": 24396, "remote_ip": "172.64.148.235", "remote_port": 443, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.387239", "type": "network_connection", "details": {"pid": 10200, "remote_ip": "127.0.0.1", "remote_port": 60907, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.387392", "type": "network_connection", "details": {"pid": 0, "remote_ip": "127.0.0.1", "remote_port": 54523, "status": "TIME_WAIT"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.387503", "type": "network_connection", "details": {"pid": 4944, "remote_ip": "127.0.0.1", "remote_port": 49693, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.387594", "type": "network_connection", "details": {"pid": 7260, "remote_ip": "34.120.68.241", "remote_port": 443, "status": "CLOSE_WAIT"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.387744", "type": "network_connection", "details": {"pid": 4944, "remote_ip": "127.0.0.1", "remote_port": 49694, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.387854", "type": "network_connection", "details": {"pid": 23692, "remote_ip": "127.0.0.1", "remote_port": 60917, "status": "ESTABLISHED"}, "risk_score": 10}
+{"timestamp": "2026-03-03T07:53:56.388253", "type": "network_connection", "details": {"pid": 0, "remote_ip": "127.0.0.1", "remote_port": 54520, "status": "TIME_WAIT"}, "risk_score": 10}
